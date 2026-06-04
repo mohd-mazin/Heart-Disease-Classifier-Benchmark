@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.cache
+pdf_text.txt
+Heart-Disease-Classifier-Benchmark11.pdf
